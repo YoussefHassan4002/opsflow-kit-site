@@ -1,0 +1,300 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>OpsFlow Kit — 5 Production-Hardened n8n AI Workflows for Store &amp; Service Ops</title>
+  <meta name="description" content="Skip broken 5,000-template mega-packs. Import 5 hardened n8n AI workflows + global error monitor for support triage, invoice chasing, review safety, failed-payment rescue, and daily founder KPIs.">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <div class="scroll-rail" aria-hidden="true">
+    <div id="scroll-bar" class="scroll-rail-bar"></div>
+  </div>
+
+  <header class="topbar">
+    <div class="frame nav">
+      <a class="brand" href="#">
+        <span class="brand-mark" aria-hidden="true">OF</span>
+        OpsFlow Kit
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#pipeline">01 / Workflows</a>
+        <a href="#roi">02 / Zapier ROI</a>
+        <a href="#pricing">03 / Pricing</a>
+      </nav>
+      <div class="nav-actions">
+        <button id="toggle-motion" class="btn btn-sm" type="button">Pause 3D Motion</button>
+        <a class="btn btn-primary btn-sm" href="#pricing">Get Kit — $79</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="frame hero-grid">
+        <div>
+          <div class="kicker">
+            <span class="kicker-dot" aria-hidden="true"></span>
+            Verified on n8n 3.7+ · Zero Hardcoded Secrets · Full Error Handling
+          </div>
+          <h1>5 hardened n8n AI workflows that plug daily <em>revenue leaks</em>.</h1>
+          <p class="hero-lead">
+            Stop wasting money on padded 5,000-template packs full of broken demos. Import 5 real operations workflows + a catch-all Error Monitor with retry policies, explicit webhook status codes, and 15-minute setup docs.
+          </p>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="#pricing">Buy OpsFlow Kit ($79 One-Time)</a>
+            <a class="btn btn-secondary" href="#pipeline">Inspect 3D Pipeline ↓</a>
+          </div>
+        </div>
+
+        <aside class="spec-box" aria-label="Package specifications">
+          <div class="spec-head">
+            <span>KIT // MANIFEST</span>
+            <span>N8N 3.7+ VERIFIED</span>
+          </div>
+          <div class="spec-rows">
+            <div class="spec-cell">
+              <span class="spec-label">Workflows Included</span>
+              <span class="spec-val ok">5 + Error Bot</span>
+            </div>
+            <div class="spec-cell">
+              <span class="spec-label">Per-Task Tax</span>
+              <span class="spec-val ok">$0 / forever</span>
+            </div>
+            <div class="spec-cell">
+              <span class="spec-label">Setup Time</span>
+              <span class="spec-val">~15 min</span>
+            </div>
+            <div class="spec-cell">
+              <span class="spec-label">Starter Price</span>
+              <span class="spec-val">$79 once</span>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- SCROLLABLE 3D WORKFLOW PIPELINE -->
+    <section id="pipeline" class="section">
+      <div class="frame">
+        <div class="section-bar">
+          <div>
+            <span class="section-index">01 / Production Workflow Architecture</span>
+            <h2>Scroll through all 5 workflows + safety guards.</h2>
+          </div>
+          <span class="tag">Every network node ships with 3x retry + error routing</span>
+        </div>
+
+        <div class="scrolly-layout">
+          <div class="chapters" id="chapters">
+            <article class="chapter is-active" data-step="0" tabindex="0">
+              <span class="chapter-num">WF-01 // SUPPORT INBOX TRIAGE</span>
+              <h3>Classify urgent tickets, alert Slack, and stage safe Gmail Drafts.</h3>
+              <p>
+                Validates incoming payloads (HTTP 400 on bad fields), runs Gemini JSON triage (category, urgency, sentiment), escalates angry or VIP buyers to `#support-escalations`, and saves a grounded reply in Gmail Drafts.
+              </p>
+              <div class="chapter-meta">
+                <span class="tag ok">Human-in-the-Loop Draft</span>
+                <span class="tag">Explicit 200 / 400 / 502</span>
+              </div>
+            </article>
+
+            <article class="chapter" data-step="1" tabindex="0">
+              <span class="chapter-num">WF-02 // OVERDUE INVOICE CHASER</span>
+              <h3>Politely escalate unpaid invoices at Day 3, Day 7, and Day 14.</h3>
+              <p>
+                Single-pass All-Items engine scans unpaid rows, skips Paid/Void invoices, blocks same-day duplicate chases, and drafts progressively firmer reminders with your payment link.
+              </p>
+              <div class="chapter-meta">
+                <span class="tag ok">Zero Duplicate Sends</span>
+                <span class="tag">3-Stage Tone Escalation</span>
+              </div>
+            </article>
+
+            <article class="chapter" data-step="2" tabindex="0">
+              <span class="chapter-num">WF-03 // SMART REVIEW SAFETY GUARD</span>
+              <h3>Never ask an unhappy buyer for a public 1-star Google review.</h3>
+              <p>
+                When an order delivers, OpsFlow checks your Support Tickets log first. Happy buyers get a warm review invite; anyone with an open or negative ticket is routed privately to `#customer-care` instead.
+              </p>
+              <div class="chapter-meta">
+                <span class="tag warn">Open-Ticket Suppression</span>
+                <span class="tag ok">5-Star Protection</span>
+              </div>
+            </article>
+
+            <article class="chapter" data-step="3" tabindex="0">
+              <span class="chapter-num">WF-04 // STRIPE CHURN RESCUE</span>
+              <h3>Recover failed subscriptions with human rescue emails + VIP alerts.</h3>
+              <p>
+                Listens to Stripe `invoice.payment_failed`, flags high-value accounts ($250+) for instant `#revenue-rescue` Slack pings, and drafts a calm card-update email carrying the hosted Stripe invoice URL.
+              </p>
+              <div class="chapter-meta">
+                <span class="tag ok">VIP Threshold Router</span>
+                <span class="tag">Stripe Webhook Ready</span>
+              </div>
+            </article>
+
+            <article class="chapter" data-step="4" tabindex="0">
+              <span class="chapter-num">WF-05 // DAILY EXECUTIVE BRIEF (FREE LEAD MAGNET)</span>
+              <h3>Wake up at 8 AM to one 10-line founder KPI digest in Slack &amp; Email.</h3>
+              <p>
+                Pulls Orders, Support Tickets, and Unpaid Invoices in parallel, aggregates revenue + overdue cash at risk, and writes your top 3 morning priorities automatically.
+              </p>
+              <div class="chapter-meta">
+                <span class="tag ok">Included Free on n8n Hub</span>
+                <span class="tag">+ WF-00 Global Error Monitor</span>
+              </div>
+            </article>
+          </div>
+
+          <div class="stage-col">
+            <div class="stage-viewport">
+              <div class="stage-hud">
+                <span id="hud-label">WF-01 // AI SUPPORT TRIAGE</span>
+                <div class="hud-dots" role="group" aria-label="Select workflow stage">
+                  <button class="hud-step-btn is-active" data-goto="0" type="button">01</button>
+                  <button class="hud-step-btn" data-goto="1" type="button">02</button>
+                  <button class="hud-step-btn" data-goto="2" type="button">03</button>
+                  <button class="hud-step-btn" data-goto="3" type="button">04</button>
+                  <button class="hud-step-btn" data-goto="4" type="button">05</button>
+                </div>
+              </div>
+
+              <div class="scene-3d" id="scene-3d">
+                <div class="rig-3d" id="rig-3d">
+                  <div class="canvas-head">
+                    <span id="canvas-file">01-ai-support-inbox-triage.json</span>
+                    <span style="color:#2bd98c;">EXECUTION: V1 · RETRY 3X</span>
+                  </div>
+                  <div class="node-chain" id="node-chain"></div>
+                  <div class="payload-box" id="payload-box"></div>
+                </div>
+              </div>
+
+              <div class="stage-foot">
+                <span id="hud-angle">ROT X: 13° · Y: -16°</span>
+                <span>ZERO HARDCODED SECRETS</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- INTERACTIVE ROI CALCULATOR -->
+    <section id="roi" class="section">
+      <div class="frame">
+        <div class="section-bar">
+          <div>
+            <span class="section-index">02 / Payback Math</span>
+            <h2>Calculate your annual Zapier + manual ops savings.</h2>
+          </div>
+        </div>
+
+        <div class="calc-shell">
+          <div class="slider-group">
+            <div>
+              <div class="slider-label">
+                <label for="tasks-range">Monthly Automation Tasks</label>
+                <strong id="tasks-val">15,000 tasks/mo</strong>
+              </div>
+              <input id="tasks-range" type="range" min="2000" max="60000" step="1000" value="15000" style="width:100%;">
+            </div>
+
+            <div>
+              <div class="slider-label">
+                <label for="hours-range">Manual Support &amp; Billing Hours Saved / Week</label>
+                <strong id="hours-val">6 hrs/wk</strong>
+              </div>
+              <input id="hours-range" type="range" min="1" max="20" step="1" value="6" style="width:100%;">
+            </div>
+
+            <p style="color:var(--muted);margin:0;font-size:0.9rem;">
+              Self-hosted n8n runs in a single Docker container (~$5–$10/mo VPS) with zero per-task surcharges.
+            </p>
+          </div>
+
+          <div class="calc-readout">
+            <div style="font-size:0.72rem;color:#8b95a5;text-transform:uppercase;">Estimated Annual Value</div>
+            <div id="roi-total" class="calc-big">$17,400/yr</div>
+            <div id="roi-breakdown" style="font-size:0.76rem;color:#c8f5df;">Zapier savings + ops time reclaimed vs. $79 one-time kit</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRICING -->
+    <section id="pricing" class="section" style="border-bottom:0;">
+      <div class="frame">
+        <div class="section-bar">
+          <div>
+            <span class="section-index">03 / One-Time Purchase</span>
+            <h2>Import once. Own the JSON forever.</h2>
+          </div>
+        </div>
+
+        <div class="pricing-grid">
+          <article class="plan">
+            <span class="plan-tag">01 // TRY FIRST</span>
+            <h3>Free Lead Magnet</h3>
+            <div class="plan-price">$0</div>
+            <ul class="plan-list">
+              <li>WF-05: Daily Executive Morning Brief JSON</li>
+              <li>All 3 starter CSV templates</li>
+              <li>Local n8n Docker quickstart</li>
+            </ul>
+            <a id="cta-free" class="btn btn-secondary" href="https://n8n.io/creators" target="_blank" rel="noreferrer">Download Free on n8n Hub</a>
+          </article>
+
+          <article class="plan featured">
+            <span class="plan-tag">02 // SINGLE BUSINESS</span>
+            <h3>Starter Ops Kit</h3>
+            <div class="plan-price">$79 <small>one-time</small></div>
+            <ul class="plan-list">
+              <li>All 5 hardened workflows + WF-00 Error Monitor</li>
+              <li>Retry logic, 400/502 webhook guards &amp; sticky notes</li>
+              <li>Google Sheets CSVs + Notion database schemas</li>
+              <li>15-minute Setup Guide + curl test payloads</li>
+            </ul>
+            <a id="cta-starter" class="btn btn-primary" href="https://polar.sh" target="_blank" rel="noreferrer">Buy Starter Kit via Polar.sh</a>
+          </article>
+
+          <article class="plan">
+            <span class="plan-tag">03 // AGENCIES &amp; CONSULTANTS</span>
+            <h3>Commercial License</h3>
+            <div class="plan-price">$149 <small>one-time</small></div>
+            <ul class="plan-list">
+              <li>Everything in Starter Ops Kit</li>
+              <li>Unlimited client deployment rights</li>
+              <li>Lifetime workflow updates</li>
+              <li>Priority setup email support</li>
+            </ul>
+            <a id="cta-commercial" class="btn btn-secondary" href="https://whop.com" target="_blank" rel="noreferrer">Buy Commercial on Whop</a>
+          </article>
+        </div>
+
+        <div class="dfy-strip">
+          <div>
+            <span class="section-index" style="margin-bottom:0.25rem;">OPTIONAL DONE-FOR-YOU INSTALL</span>
+            <h3 style="margin-bottom:0.25rem;">Want all 5 workflows wired on your server in 48 hours?</h3>
+            <p style="color:var(--muted);margin:0;">1-on-1 setup, Gemini/Gmail/Slack/Stripe credential wiring, and custom prompt tuning to match your policies.</p>
+          </div>
+          <a id="cta-dfy" class="btn btn-primary" href="mailto:hello@opsflowkit.com?subject=OpsFlow%20Done-For-You%20Setup">Book DFY Setup ($750)</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="frame foot-row">
+      <span>OPSFLOW KIT // PRODUCTION N8N AUTOMATIONS</span>
+      <span>100% SELF-HOSTABLE · NO SUBSCRIPTION LOCK-IN</span>
+    </div>
+  </footer>
+
+  <script src="./app.js"></script>
+</body>
+</html>
